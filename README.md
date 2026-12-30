@@ -1,5 +1,6 @@
 <img width="1280" height="320" alt="Ibrahim Mohamed" src="https://github.com/user-attachments/assets/2a7189a9-e4fd-46af-af48-147bccc8caa9" />
 
+
 <p align="center">
   <a href="https://www.linkedin.com/in/ibrahim-mohamed-136a57298"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/IbrahimMohamed03"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
