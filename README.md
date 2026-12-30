@@ -1,3 +1,5 @@
+<img width="1280" height="320" alt="photo_2026-12-30_02-38-32" src="https://github.com/user-attachments/assets/2a7189a9-e4fd-46af-af48-147bccc8caa9" />
+
 # Hi, I'm Ibrahim Mohamed 👋
 
 **Flutter Developer** based in Cairo, Egypt 🇪🇬
