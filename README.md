@@ -1,4 +1,3 @@
-[profile-README.md](https://github.com/user-attachments/files/37017329/profile-README.md)
 <img width="1280" height="320" alt="Ibrahim Mohamed" src="https://github.com/user-attachments/assets/2a7189a9-e4fd-46af-af48-147bccc8caa9" />
 
 <p align="center">
